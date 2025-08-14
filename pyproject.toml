@@ -53,10 +53,10 @@ test = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/clewcrew/clewcrew-framework"
-Documentation = "https://clewcrew.dev/docs/framework"
-Repository = "https://github.com/clewcrew/clewcrew-framework"
-"Bug Tracker" = "https://github.com/clewcrew/clewcrew-framework/issues"
+Homepage = "https://github.com/nkllon/clewcrew-framework"
+Documentation = "https://github.com/nkllon/clewcrew-framework#readme"
+Repository = "https://github.com/nkllon/clewcrew-framework"
+"Bug Tracker" = "https://github.com/nkllon/clewcrew-framework/issues"
 
 [project.scripts]
 clewcrew-framework = "clewcrew_framework.cli:main"
